@@ -40,6 +40,7 @@ clip('thunk','selected/impactPlank_medium_000.ogg')
 ff(['-y','-ar',String(rate),'-ac','1','-f','s16le','-i','pipe:0','-c:a','pcm_s16le',assets+'bank.wav'],Buffer.concat(parts))
 writeFileSync(assets+'cues.json',JSON.stringify(cue))
 const suno='output/music/skytrail-suno.mp3'
-const music=existsSync(suno)?suno:'output/music/valley.mp3'
-if(existsSync(music))copyFileSync(music,assets+'valley.mp3')
+const music=[suno,'output/music/valley.mp3',assets+'valley.mp3'].find(file=>existsSync(file))
+if(!music)throw new Error('No music found. Run node tools/valley-drums.mjs first.')
+if(music!==assets+'valley.mp3')copyFileSync(music,assets+'valley.mp3')
 console.log(Object.keys(cue).length,'samples packed, music:',music)
