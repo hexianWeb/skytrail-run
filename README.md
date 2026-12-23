@@ -8,7 +8,11 @@
   <img src="docs/piers.png" width="30%" alt="借助金块标记连续跳上断台">
 </p>
 
-## 开始试玩
+## 直接试玩
+
+在 [山谷离线版](demo/Skytrail.html) 页面选择下载原始文件，用浏览器打开保存的 HTML。也可先看 [连续过障](demo/Skytrail-Run.mp4) 和 [失误追击](demo/Skytrail-Pursuit.mp4) 两段有声录像。
+
+## 从源码运行
 
 使用 Node.js 22.12 或更新版本。安装依赖后启动本地开发服务。
 
@@ -46,8 +50,14 @@ node tools/phone.mjs
 
 - `web/` 包含路线和角色模拟、手势、渲染、音频和界面。运行 `npm test` 可独立验证操作、路线和机关。
 - `public/` 已包含运行所需的模型、像素贴图和声音。常规构建无需安装 Blender 或 FFmpeg。
-- `art/` 保留美术制作脚本和入选音效。历史脚本可能依赖制作阶段的参考图、皮肤或中间工程，这些输入不随项目分发。
+- [Blender 工程索引](art/README.md)列有玩家、追兵、红石机关和场景。部分制作脚本依赖历史参考图、原始皮肤或中间工程，这些输入不随项目分发。
 - `npm run minerals` 重建三类矿物。安装 FFmpeg 后可用 `node tools/valley-drums.mjs` 和 `npm run audio` 重新制作鼓乐和音效库。
 - 运行 `npx playwright install chromium` 安装浏览器后，可用 `npm run smoke -- --offline` 验证单文件版。运行 `npm run review` 需要本机开发服务监听 5178 端口。
 
 [素材与声音来源](docs/credits.md)
+
+## 下一地貌 · 苇灯泽
+
+沼泽的[美术方案和四个视角](docs/swamp/README.md)已经可以在 Blender 里检查。当前可玩的路线仍是山谷。
+
+[![红木栈桥、睡莲和高脚木屋](docs/swamp/Reedlight-Cover.png)](docs/swamp/README.md)
