@@ -6,3 +6,5 @@
 *.mp3 binary
 *.ogg binary
 *.blend binary
+*.mp4 binary
+/demo/*.html binary
