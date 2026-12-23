@@ -1,0 +1,17 @@
+/node_modules/
+/dist/
+/output/
+/.vite/
+/.codegraph/
+/.idea/
+/.vscode/
+/.env*
+*.local
+*.log
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+/art/skins/
+/跑酷参考拆解与首关方案.md
+Thumbs.db
+.DS_Store
